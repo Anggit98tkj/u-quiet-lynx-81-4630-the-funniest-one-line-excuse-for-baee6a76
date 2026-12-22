@@ -7,8 +7,8 @@ from pathlib import Path
 def build_line() -> str:
     beats = [
         "I only got up for coffee,",
-        "but these pajamas have pockets and zero judgment,",
-        "so my jeans failed the job interview for today.",
+        "but these pajamas have pockets, zero judgment, and passed probation,",
+        "so my jeans are officially unemployed today.",
     ]
     return " ".join(beats)
 
